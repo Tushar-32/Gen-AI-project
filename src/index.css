@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-main: #15284E;
+    --card-bg: rgba(21, 40, 78, 0.85);
+    --border-glow: rgba(246, 140, 30, 0.45);
+  }
+
+  body {
+    background-color: #0B152C;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(246, 140, 30, 0.14) 0px, transparent 48%),
+      radial-gradient(at 100% 0%, rgba(30, 55, 105, 0.45) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, rgba(239, 229, 207, 0.08) 0px, transparent 55%),
+      radial-gradient(circle at 50% 50%, rgba(11, 21, 44, 0.96) 0%, rgba(21, 40, 78, 1) 100%);
+    background-attachment: fixed;
+    color: #EFE5CF;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Coastal Navy & Tangerine Grid Utilities */
+.cyber-grid {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(239, 229, 207, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(239, 229, 207, 0.04) 1px, transparent 1px);
+}
+
+.cyber-dots {
+  background-image: radial-gradient(rgba(246, 140, 30, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Glassmorphism Classes (Navy + Sand + Tangerine) */
+.glass-panel {
+  background: rgba(21, 40, 78, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(239, 229, 207, 0.18);
+  box-shadow: 0 12px 36px 0 rgba(5, 10, 24, 0.55);
+}
+
+.glass-panel-glow {
+  background: rgba(21, 40, 78, 0.92);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(246, 140, 30, 0.50);
+  box-shadow: 0 0 35px rgba(246, 140, 30, 0.22);
+}
+
+/* Premium Gradient Text */
+.cyan-gradient-text, .brand-gradient-text {
+  background: linear-gradient(135deg, #EFE5CF 0%, #F7EFE0 35%, #F68C1E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #EFE5CF 0%, #F68C1E 65%, #DE6B10 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Interactive Card Hover & Click Effects */
+.interactive-card {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.interactive-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px -10px rgba(246, 140, 30, 0.28);
+  border-color: rgba(246, 140, 30, 0.6);
+}
+.interactive-card:active {
+  transform: translateY(-1px) scale(0.99);
+}
+
+/* 3D Flash Card Transform Styles */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Custom Navy & Tangerine Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B152C;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E3769;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F68C1E;
+}
